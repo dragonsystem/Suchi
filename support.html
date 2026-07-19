@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suchi サポート</title>
+<style>
+  :root {
+    --bg-top: #3C3B4D;
+    --bg-bottom: #141526;
+    --card: rgba(255, 255, 255, 0.05);
+    --line: rgba(255, 255, 255, 0.12);
+    --text: #ECECEC;
+    --muted: rgba(236, 236, 236, 0.62);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+    background: radial-gradient(120% 90% at 50% 0%, var(--bg-top) 0%, var(--bg-bottom) 100%) fixed;
+    color: var(--text);
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 64px 24px 96px; }
+  header { text-align: center; margin-bottom: 64px; }
+  .arrow { width: 72px; height: 72px; margin: 0 auto 20px; display: block; }
+  h1 { font-size: 1.6rem; font-weight: 700; letter-spacing: 0.06em; }
+  .app-name { font-size: 0.95rem; color: var(--muted); letter-spacing: 0.22em; margin-top: 6px; }
+  .lead {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 48px;
+    font-size: 0.95rem;
+  }
+  section { margin-bottom: 44px; }
+  h2 {
+    font-size: 1.05rem; font-weight: 700;
+    padding-bottom: 10px; margin-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+    letter-spacing: 0.04em;
+  }
+  p, li, dt, dd { font-size: 0.92rem; color: var(--text); }
+  ul { padding-left: 1.4em; }
+  li { margin-bottom: 6px; }
+  dt { font-weight: 700; margin-top: 18px; }
+  dd { color: var(--muted); margin-left: 0; }
+  .note { color: var(--muted); font-size: 0.85rem; }
+  a { color: #AFC3FF; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    text-align: center; margin-top: 72px;
+    color: var(--muted); font-size: 0.78rem; letter-spacing: 0.08em;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg class="arrow" viewBox="0 0 100 100" aria-hidden="true">
+      <polygon points="19.97,97.92 50,71.31 80.03,97.92 83.33,94.65 50,0 16.67,94.65"
+               fill="#FFFFFF"/>
+    </svg>
+    <h1>サポート</h1>
+    <div class="app-name">SUCHI ─ コンパス直線ナビ</div>
+  </header>
+
+  <div class="lead">
+    Suchi は、オートバイ・自転車・散歩のための「コンパス型ナビ」です。
+    曲がり角の案内はせず、目的地への方角と直線距離だけを表示します。
+    ご不明な点・不具合のご報告は、本ページのお問い合わせ先までお寄せください。
+  </div>
+
+  <section>
+    <h2>よくある質問</h2>
+    <dl>
+      <dt>Q. 目的地はどうやって設定しますか？</dt>
+      <dd>A. 地図を長押しするとピンが立ちます。地図上のスポット（お店や施設のアイコン）をタップしたり、下部の検索バーから名称で検索したりすることもできます。「ここへ行く」をタップするとナビが始まります。</dd>
+
+      <dt>Q. 経路（ルート）は表示されますか？</dt>
+      <dd>A. 表示されません。Suchi は目的地への「方角」と「直線距離」だけを示すアプリです。どの道を走るかはご自身でお選びください。</dd>
+
+      <dt>Q. ナビを終了するには？</dt>
+      <dd>A. ナビ画面下部の「✕」ボタンを長押しすると終了し、走行記録が保存されます。</dd>
+
+      <dt>Q. 矢印の向きがおかしいときは？</dt>
+      <dd>A. 端末のコンパスが磁気の影響を受けている可能性があります。金属や磁石（マグネット式ホルダー等）から離し、端末を8の字に動かしてキャリブレーションしてください。</dd>
+
+      <dt>Q. 走行記録はどこに保存されますか？</dt>
+      <dd>A. すべてお使いの端末の中にのみ保存されます。外部サーバーへの送信はありません。詳しくは<a href="./index.html">プライバシーポリシー</a>をご覧ください。</dd>
+
+      <dt>Q. 走行記録を別の端末に移せますか？</dt>
+      <dd>A. 走行記録画面のメニューからJSONファイルとして書き出し、新しい端末で読み込むことができます。</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>安全にお使いいただくために</h2>
+    <ul>
+      <li>運転中は画面を注視せず、必ず安全な場所に停車してから操作してください。</li>
+      <li>本アプリは経路の安全性を保証するものではありません。交通規制・道路状況に従って走行してください。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <p>
+      不具合のご報告・ご要望・その他のお問い合わせは、以下のメールアドレスまでお願いします。<br>
+      <a href="mailto:ryu8118@yahoo.co.jp">ryu8118@yahoo.co.jp</a>
+    </p>
+    <p class="note">内容を確認のうえ、順次返信いたします。お使いの機種・iOSバージョン・発生状況を添えていただけるとスムーズです。</p>
+  </section>
+
+  <footer>© 2026 RYU KANEKO ─ SUCHI ─ <a href="./index.html">プライバシーポリシー</a></footer>
+</main>
+</body>
+</html>
