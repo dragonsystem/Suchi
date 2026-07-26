@@ -29,6 +29,13 @@
   }
   h1 { font-size: 1.6rem; font-weight: 700; letter-spacing: 0.06em; }
   .app-name { font-size: 0.95rem; color: var(--muted); letter-spacing: 0.22em; margin-top: 6px; }
+  .langswitch { margin-top: 22px; font-size: 0.85rem; letter-spacing: 0.04em; }
+  .langswitch a { color: var(--muted); text-decoration: none; padding: 0 10px; }
+  .langswitch a:hover { color: var(--text); }
+  .langswitch span { color: rgba(236,236,236,0.25); }
+  .langdivider { border: 0; border-top: 1px solid var(--line); margin: 72px 0 56px; }
+  .langhead { text-align: center; margin-bottom: 48px; }
+  .langhead h1 { font-size: 1.4rem; }
   .updated { font-size: 0.8rem; color: var(--muted); margin-top: 18px; }
   .lead {
     background: var(--card);
@@ -66,10 +73,11 @@
     </svg>
     <h1>プライバシーポリシー</h1>
     <div class="app-name">SUCHI ─ コンパス直線ナビ</div>
+    <div class="langswitch"><a href="#ja">日本語</a><span>|</span><a href="#en">English</a></div>
     <div class="updated">最終更新日: 2026年7月19日</div>
   </header>
 
-  <div class="lead">
+  <div class="lead" id="ja">
     Suchi（以下「本アプリ」）は、バイク・自転車向けのコンパス型直線ナビゲーションアプリです。
     本アプリは、<strong>ユーザーの情報を外部に送信・収集しません</strong>。
     すべてのデータはお使いの端末の中だけに保存されます。
@@ -132,6 +140,81 @@
     <h2>7. お問い合わせ</h2>
     <p>
       本アプリおよび本ポリシーに関するお問い合わせは、以下の連絡先までお願いします。<br>
+      <a href="mailto:ryu8118@yahoo.co.jp">ryu8118@yahoo.co.jp</a>
+    </p>
+  </section>
+
+  <hr class="langdivider">
+
+  <div class="langhead" id="en">
+    <h1>Privacy Policy</h1>
+    <div class="app-name">SUCHI ─ COMPASS BEELINE NAV</div>
+    <div class="updated">Last updated: July 19, 2026</div>
+  </div>
+
+  <div class="lead">
+    Suchi (the "App") is a compass-style navigation app for motorcycles and bicycles.
+    The App <strong>does not collect or transmit any of your information</strong>.
+    All data stays on your device.
+  </div>
+
+  <section>
+    <h2>1. Information We Use and Why</h2>
+    <p>The App uses the following information on your device only.</p>
+    <ul>
+      <li><strong>Location (while using the app)</strong> ─ to show the bearing and straight-line distance to your destination, and to record your route.</li>
+      <li><strong>Device heading (compass)</strong> ─ to draw the arrow and compass ring on the navigation screen.</li>
+    </ul>
+    <p class="note">This information is never sent to the developer or to any third party.</p>
+  </section>
+
+  <section>
+    <h2>2. Where Your Data Is Stored</h2>
+    <p>
+      Ride logs (route, distance, time, destination name, notes, and so on) are stored only in a
+      database on your device. Nothing is uploaded to the cloud automatically.
+    </p>
+  </section>
+
+  <section>
+    <h2>3. Third Parties and Tracking</h2>
+    <ul>
+      <li>We do not provide your information to third parties.</li>
+      <li>The App shows no ads. It contains no advertising or analytics SDKs.</li>
+      <li>The App does not track you across apps.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. About the Map Service</h2>
+    <p>
+      The App uses Apple's MapKit to display maps and search for places.
+      Apple's privacy policy applies to the retrieval of map data.
+      For details, see <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>5. Exporting and Deleting Your Data</h2>
+    <ul>
+      <li>You can export your ride logs as a JSON file from within the App. Please manage exported files yourself.</li>
+      <li>Ride logs can be deleted individually inside the App.</li>
+      <li>Deleting the App from your device erases all stored data.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      This policy may be revised as features are added or changed.
+      Any significant change will be announced on this page.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Contact</h2>
+    <p>
+      For questions about the App or this policy, please contact us at:<br>
       <a href="mailto:ryu8118@yahoo.co.jp">ryu8118@yahoo.co.jp</a>
     </p>
   </section>
